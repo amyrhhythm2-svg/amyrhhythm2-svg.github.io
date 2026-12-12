@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Miss Amyrh | عالم المغناطيس</title>
+<meta name="claude:search" content="منصة تعليمية عربية عن المغناطيس للصف الأول الإعدادي مع Miss Amyrh. ثلاثة دروس، وكل درس فيه فيديو شرح وملزمة ومعمل افتراضي واختبار تفاعلي. تصميم داكن بألوان زرقاء مضيئة مثل منصات الشرح المصرية.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#030812">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#030812;--card:#0a1424;--line:#16284a;--acc:#22d3ee;--acc2:#3b82f6;--tx:#e6f1ff;--mut:#8aa0c0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(circle at 50% -10%,#0c2a5a 0,var(--bg) 55%) fixed;color:var(--tx);font-family:'Cairo',Tahoma,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+.hero{text-align:center;padding:24px 0 8px}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:56px;background:linear-gradient(135deg,var(--acc2),var(--acc));box-shadow:0 0 40px #22d3ee55}
+.hero small{color:var(--acc);font-weight:600;letter-spacing:.5px}
+h1{margin:4px 0 6px;font-size:40px;font-weight:800;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);margin:0}
+h2{font-size:22px;margin:30px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:14px}
+.card{display:flex;align-items:center;gap:14px;width:100%;text-align:right;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;color:var(--tx);font:inherit;cursor:pointer;transition:.2s}
+.card:hover{border-color:var(--acc);box-shadow:0 0 22px #22d3ee33;transform:translateY(-2px)}
+.num{font-size:26px;font-weight:800;color:var(--acc);min-width:44px;opacity:.9}
+.card h3{margin:0;font-size:18px}.card span.d{color:var(--mut);font-size:13px}
+.back{background:none;border:1px solid var(--line);color:var(--acc);border-radius:12px;padding:8px 16px;font:inherit;cursor:pointer;margin-bottom:14px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:14px;padding:12px 6px;font:inherit;font-weight:600;cursor:pointer}
+.tab.on{color:#03121f;background:linear-gradient(90deg,var(--acc),var(--acc2));border-color:transparent}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.ph{aspect-ratio:16/9;border:1px dashed var(--line);border-radius:14px;display:grid;place-items:center;color:var(--mut);text-align:center;padding:10px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#03121f;font-weight:800;border-radius:12px;padding:11px 20px;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer;margin-top:10px}
+.q{margin-bottom:18px}.q b{display:block;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:right;background:#0d1b33;border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:10px 12px;margin-bottom:7px;font:inherit;cursor:pointer}
+.opt.ok{background:#064e3b;border-color:#10b981}.opt.no{background:#5b1620;border-color:#ef4444}
+.score{font-weight:800;color:var(--acc);margin-top:6px}
+.stage{display:flex;justify-content:center;align-items:center;height:110px;direction:ltr;gap:0;margin:10px 0;overflow:hidden}
+.mg{display:flex;font-weight:800;font-size:22px;border-radius:8px;overflow:hidden;transition:transform .3s}
+.mg i{font-style:normal;width:56px;height:44px;display:grid;place-items:center}
+.N{background:#ef4444}.S{background:#3b82f6}
+input[type=range]{width:100%;accent-color:#22d3ee}
+.msg{text-align:center;font-weight:800;font-size:18px;min-height:28px}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:34px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div id="home">
+  <div class="hero">
+    <div class="avatar">🧲</div>
+    <small>الصف الأول الإعدادي</small>
+    <h1>Miss Amyrh</h1>
+    <p>شرح مبسط وممتع لوحدة المغناطيس</p>
+  </div>
+  <h2>عالم المغناطيس</h2>
+  <p class="sub">اختار الدرس لبدء المذاكرة</p>
+  <div id="list"></div>
+</div>
+
+<div id="lesson" class="hide">
+  <button class="back" id="back">رجوع</button>
+  <h2 id="lt" style="margin-top:0"></h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="panel" id="panel"></div>
+</div>
+
+<footer>جميع الحقوق محفوظة © Miss Amyrh ٢٠٢٦ - ٢٠٢٧</footer>
+</div>
+
+<script>
+/* ===== عدّلي الروابط هنا فقط =====
+   video: رابط تضمين يوتيوب مثل https://www.youtube.com/embed/XXXX
+   pdf:   رابط ملف الملزمة (PDF) */
+const LESSONS=[
+{t:"طبيعة المغناطيس",d:"ما هو المغناطيس؟ وما خواصه؟",video:"1DgEmhZ3HvJ2dmuu6hdcxjGe55C83_QeW",pdf:"1NdP9efxypvSjvptRQwXtp5JVGUdYqiVr",quiz:"https://notebooklm.link.google/L0HfyvgViGQD",
+ lab:"flip",
+ q:[["المغناطيس يجذب:",["الحديد","الخشب","البلاستيك","الزجاج"],0],
+    ["تكون قوة الجذب أكبر ما يمكن عند:",["المنتصف","القطبين","أي مكان","الأطراف الجانبية"],1],
+    ["الأقطاب المتشابهة عند تقريبها:",["تتنافر","تتجاذب","لا تتأثر","تلتصق"],0]]},
+{t:"تجارب وتطبيقات مغناطيسية",d:"تجارب بسيطة واستخدامات في حياتنا",video:"1DgEmhZ3HvJ2dmuu6hdcxjGe55C83_QeW",pdf:"1bR7oYGWq2zcNvzFaSlkXDreVmUFXtDiV",quiz:"https://notebooklm.link.google/562NCSPHdLXf",
+ lab:["QSzItK8Bq80"],
+ q:[["الأداة التي تحدد الاتجاهات هي:",["البوصلة","المسطرة","الميزان","المحرار"],0],
+    ["عند رش برادة الحديد حول مغناطيس تتجمع أكثر عند:",["المنتصف","القطبين","لا تتجمع","طرف واحد فقط"],1],
+    ["من تطبيقات المغناطيس في المنزل:",["باب الثلاجة","المصباح فقط","الكوب","الكرسي"],0]]},
+{t:"أنواع المغناطيسات",d:"الطبيعي والصناعي والكهربائي",video:"1Pjnj7bwQ0DpTp1IgXqnz-FowHMfRtxHA",pdf:"159nDqTMzZN5JwW4oJjNA_TSt8p71fBZY",quiz:"https://notebooklm.link.google/nw5fEIe7PE9v",
+ lab:["s:CULDP5ZKEQo","s:wQAVDJvBL6Y","s:FJ8KB_vL7L4","s:iBteTQzZiYo"],
+ q:[["المغناطيس الذي يعمل عند مرور تيار كهربي هو:",["الكهربائي","القضيبي","الطبيعي","حدوة الحصان"],0],
+    ["المغناطيس الذي يشبه حرف U هو:",["حدوة الحصان","الدائري","القضيبي","الإبري"],0],
+    ["المغناطيس الطبيعي يسمى:",["حجر المغناطيس","الحديد","النحاس","الألومنيوم"],0]]}
+];
+const LABURL="https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_ar.html";
+const $=id=>document.getElementById(id);
+const home=$("home"),les=$("lesson"),panel=$("panel");
+const dr=id=>"https://drive.google.com/file/d/"+id+"/preview";
+const dv=id=>"https://drive.google.com/file/d/"+id+"/view";
+const frame=(u,r)=>'<div style="aspect-ratio:'+(r||"16/9")+';margin-bottom:10px"><iframe src="'+u+'" style="width:100%;height:100%;border:0;border-radius:14px" allow="autoplay;fullscreen" allowfullscreen></iframe></div>';
+const lk=(u,t)=>'<a class="btn" href="'+u+'" target="_blank" rel="noopener">'+t+'</a>';
+const labf=id=>id.startsWith("s:")?'<div style="max-width:300px;margin:0 auto 22px;text-align:center">'+frame("https://www.youtube.com/embed/"+id.slice(2),"9/16")+lk("https://youtube.com/shorts/"+id.slice(2),"افتح على يوتيوب ▶️")+'</div>':'<div style="margin-bottom:18px">'+frame("https://www.youtube.com/embed/"+id)+lk("https://youtu.be/"+id,"افتح على يوتيوب ▶️")+'</div>';
+const TABS=[["🎬 فيديو شرح","video"],["📄 ملزمة وتقويم","pdf"],["🧪 معمل افتراضي","lab"],["✅ اختبار","quiz"]];
+LESSONS.forEach((l,i)=>{
+  const b=document.createElement("button");b.className="card";
+  b.innerHTML='<div class="num">0'+(i+1)+'</div><div><h3>'+l.t+'</h3><span class="d">'+l.d+'</span></div>';
+  b.onclick=()=>openL(i);$("list").appendChild(b);
+});
+$("back").onclick=()=>{les.classList.add("hide");home.classList.remove("hide");scrollTo(0,0)};
+function openL(i){
+  home.classList.add("hide");les.classList.remove("hide");scrollTo(0,0);
+  $("lt").textContent="0"+(i+1)+" | "+LESSONS[i].t;
+  $("tabs").innerHTML="";
+  TABS.forEach(([n,k])=>{
+    const b=document.createElement("button");b.className="tab";b.textContent=n;
+    b.onclick=()=>{[...$("tabs").children].forEach(x=>x.classList.remove("on"));b.classList.add("on");show(i,k)};
+    $("tabs").appendChild(b);
+  });
+  $("tabs").children[0].click();
+}
+function show(i,k){
+  const L=LESSONS[i];panel.innerHTML="";
+  if(k==="video"){
+    panel.innerHTML=L.video?frame(dr(L.video))+lk(dv(L.video),"فتح في نافذة جديدة"):'<div class="ph">فيديو الشرح قريباً 🎬</div>';
+  }else if(k==="pdf"){
+    panel.innerHTML=L.pdf?frame(dr(L.pdf),"3/4")+lk(dv(L.pdf),"فتح / تحميل الملزمة"):'<div class="ph">الملزمة قريباً 📄</div>';
+  }else if(k==="lab"){
+    L.lab==="flip"?flipLab():panel.innerHTML=L.lab.map(labf).join("");
+  }else{quiz(L);panel.insertAdjacentHTML("afterbegin",'<p style="margin-top:0">اختبار الدرس التفاعلي:</p>'+lk(L.quiz,"ابدأ الاختبار 📝")+'<hr style="border-color:#16284a;margin:18px 0"><p>تدريب سريع:</p>')}
+}
+function flipLab(){
+  panel.innerHTML='<p style="margin-top:0">حرّك المغناطيس الأيمن وبدّل قطبه، وشاهد التجاذب والتنافر.</p>'+
+  '<div class="stage"><div class="mg"><i class="S">S</i><i class="N">N</i></div><div id="r" class="mg"></div></div>'+
+  '<input type="range" id="gap" min="0" max="100" value="60"><div class="msg" id="m"></div>'+
+  '<button class="btn" id="fl">اقلب المغناطيس الأيمن 🔄</button>';
+  let f=false;
+  const upd=()=>{
+    $("r").innerHTML=f?'<i class="S">S</i><i class="N">N</i>':'<i class="N">N</i><i class="S">S</i>';
+    const g=+$("gap").value;
+    $("r").style.transform="translateX("+(g*0.6)+"px)";
+    $("r").style.marginLeft=(g*0.2)+"px";
+    $("m").textContent=f?"القطبان المختلفان يتجاذبان 🧲":"القطبان المتشابهان يتنافران ⚡";
+    $("m").style.color=f?"#10b981":"#ef4444";
+  };
+  $("fl").onclick=()=>{f=!f;upd()};$("gap").oninput=upd;upd();
+}
+function quiz(L){
+  let s=0,a=0;
+  panel.innerHTML="";
+  L.q.forEach(([q,o,c])=>{
+    const d=document.createElement("div");d.className="q";d.innerHTML="<b>"+q+"</b>";
+    o.forEach((t,j)=>{
+      const b=document.createElement("button");b.className="opt";b.textContent=t;
+      b.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;a++;
+        if(j===c){b.classList.add("ok");s++}else{b.classList.add("no");d.children[c+1].classList.add("ok")}
+        if(a===L.q.length)sc.textContent="نتيجتك: "+s+" من "+L.q.length+(s===L.q.length?" 🌟 ممتاز!":" 💪 حاول تاني");
+      };
+      d.appendChild(b);
+    });
+    panel.appendChild(d);
+  });
+  const sc=document.createElement("div");sc.className="score";panel.appendChild(sc);
+}
+</script>
+</body>
+</html>
